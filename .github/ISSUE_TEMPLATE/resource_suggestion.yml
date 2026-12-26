@@ -1,0 +1,83 @@
+name: Suggest a Developer Resource
+description: Recommend a useful resource for the collection.
+title: "[Resource]: "
+labels: ["resource suggestion"]
+body:
+  - type: input
+    id: resource_name
+    attributes:
+      label: Resource name
+      placeholder: Name of the resource
+    validations:
+      required: true
+
+  - type: input
+    id: resource_url
+    attributes:
+      label: Resource URL
+      placeholder: https://example.com
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: What does this resource offer developers?
+    validations:
+      required: true
+
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      options:
+        - Programming
+        - Web Development
+        - Mobile Development
+        - AI & Machine Learning
+        - DevOps & Cloud
+        - Cybersecurity
+        - Developer Tools
+        - Computer Science
+        - Career Development
+        - Other
+    validations:
+      required: true
+
+  - type: dropdown
+    id: level
+    attributes:
+      label: Difficulty level
+      options:
+        - Beginner
+        - Intermediate
+        - Advanced
+        - All levels
+    validations:
+      required: true
+
+  - type: dropdown
+    id: cost
+    attributes:
+      label: Pricing
+      options:
+        - Free
+        - Freemium
+        - Paid
+        - Open source
+        - Unknown
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: checklist
+    attributes:
+      label: Submission checklist
+      options:
+        - label: I checked that this resource is not already listed.
+          required: true
+        - label: I verified that the URL is accessible.
+          required: true
+        - label: This resource provides genuine value to developers.
+          required: true

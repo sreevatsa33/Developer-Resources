@@ -74,3 +74,32 @@ Feel free to open an issue with a clear explanation.
 ---
 
 Thanks for helping make Developer-Resources better for everyone!
+
+## Standard Resource Submission Format
+
+When adding a resource, use this format:
+
+- [Resource Name](https://example.com) - A concise description explaining its value.
+  - Category: Appropriate category
+  - Level: Beginner / Intermediate / Advanced
+  - Cost: Free / Freemium / Paid
+  - Accessibility: Verified tags, if applicable
+
+Replace the example URL and values with accurate information.
+
+### Submission Requirements
+
+Before opening a pull request:
+
+- Verify that the resource URL works.
+- Confirm that the resource is not already listed.
+- Use an accurate description.
+- Do not claim accessibility features without testing them.
+- Do not include personal referral or tracking links.
+- Follow the existing README formatting.
+
+### Keeping Resources Up to Date
+
+If you discover a broken, outdated, or misleading resource, please open an issue or submit a pull request with the correction.
+
+When possible, include the date on which a resource was last verified.

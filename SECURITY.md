@@ -1,43 +1,42 @@
 # Security Policy
 
-## Supported Versions
+## Scope
 
-Only the latest version of the API and its generated static endpoints (api/v1/) are actively maintained and supported with security updates.
+Developer Resources is a community-maintained collection of developer learning materials, documentation, and external links.
 
-| Version | Status | Supported |
-| --- | --- | --- |
-| v1 (main branch) | Active | Supported :white_check_mark: |
-| Legacy / Unreleased | Deprecated | Not Supported :x: |
+Security concerns may include:
 
-## Scope and Threat Model
-
-Because **Developer-Resources** is an open-source curated directory exposed via a public static JSON API and embeddable widgets, security issues generally fall into the following categories:
-
-- **Malicious or Compromised Links**: External resource URLs redirecting to phishing sites, malware, or compromised domains.
-- **Data Injection / XSS**: Malicious payloads embedded inside resource titles, descriptions, or tags that could affect downstream consumers or the DEV.to widget.
-- **Build and CI/CD Pipeline Vulnerabilities**: Exploits in the data validation scripts or GitHub Actions workflows.
+- Malicious or compromised external resource links.
+- Unsafe or misleading content submitted to the repository.
+- Malicious content in repository files.
+- Vulnerabilities in GitHub Actions workflows or repository automation.
 
 ## Reporting a Vulnerability
 
-We take the security of our community and downstream API consumers seriously. Please do not open a public GitHub Issue for security vulnerabilities.
+Please do not disclose potentially exploitable security vulnerabilities through public issues.
 
-Instead, please report security concerns privately using one of the following methods:
-- **GitHub Private Vulnerability Reporting**: Go to the repository's Security tab and click "Report a vulnerability" (preferred).
-- **Direct Maintainer Contact**: Reach out privately to the repository maintainer (@FrancisTRdev - https://dev.to/francistrdev) via DEV.to direct message if private reporting is unavailable.
-  
-## What to Include in Your Report
+If GitHub Private Vulnerability Reporting is enabled for this repository, use the repository's Security tab to submit a private report.
 
-To help us triage and resolve the issue quickly, please include:
+If private reporting is unavailable, contact the repository maintainer privately through GitHub.
 
-1. **Type of issue** (e.g., malicious URL, XSS payload in JSON data, workflow vulnerability).
-2. **Affected file or endpoint** (e.g., `data/frontend.json` or `api/v1/resources.json`).
-3. **Steps to reproduce** or a proof-of-concept demonstrating the impact.
-4. **Suggested remediation** (if you have one).
+## What to Include
 
-## Response Timeline and Disclosure Policy
+Please provide:
 
-- **Acknowledgment**: You will receive a confirmation within **48 to 72 hours**.
-- **Assessment and Fix**: Once verified, we will work on a patch (such as removing a compromised URL or hardening validation rules) and notify you once deployed.
-- **Coordinated Disclosure**: Please allow us reasonable time to resolve the issue before disclosing it publicly.
+1. A brief description of the vulnerability.
+2. The affected file, workflow, or resource.
+3. Steps to reproduce the issue.
+4. Potential impact.
+5. Suggested remediation, if available.
 
-Thank you for helping keep **Developer-Resources** safe for the community!
+## Response
+
+Reports will be reviewed as soon as reasonably possible.
+
+Please allow maintainers time to investigate and address verified issues before publicly disclosing them.
+
+## Supported Versions
+
+The default branch (`main`) is the actively maintained development branch.
+
+Other branches and forks are not guaranteed to receive security updates.
